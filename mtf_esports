@@ -1,0 +1,90 @@
+{
+  "app_name": "MLBB Arena",
+  "version": "1.0",
+  "last_update": "2026-11-30",
+  "tournaments": [
+    {
+      "id": "T001",
+      "title": "MLBB Myanmar Championship Season 1",
+      "game": "Mobile Legends: Bang Bang",
+      "status": "registering",
+      "prize_pool": "500,000 MMK",
+      "entry_fee": "Free",
+      "max_teams": 32,
+      "registered_teams": 18,
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-07",
+      "mode": "5v5 - Custom Draft Pick",
+      "banner": "https://i.imgur.com/your_banner.jpg",
+      "organizer": "MLBB Arena Official",
+      "rules": [
+        "5v5 Draft Pick Mode",
+        "Best of 3 - Semi & Final",
+        "Emblem & Hero All Unlocked",
+        "No Cheat / No Emulator"
+      ],
+      "teams": [
+        {
+          "team_id": "TEAM01",
+          "team_name": "Team Burmese Ghouls",
+          "logo": "https://i.imgur.com/team1.png",
+          "captain": "Zaw Htet",
+          "members": ["Zaw Htet", "Aung Khant", "Min Thu", "Kaung Set", "Ye Yint"],
+          "win_rate": 78,
+          "rank": "Mythic"
+        },
+        {
+          "team_id": "TEAM02",
+          "team_name": "Yangon Legends",
+          "logo": "https://i.imgur.com/team2.png",
+          "captain": "Phyo Lay",
+          "members": ["Phyo Lay", "Hein Htet", "Nay Chi", "Thura", "Sithu"],
+          "win_rate": 65,
+          "rank": "Mythic Honor"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "M001",
+          "round": "Quarter Final",
+          "team_a": "Team Burmese Ghouls",
+          "team_b": "Yangon Legends",
+          "score_a": 2,
+          "score_b": 1,
+          "status": "finished",
+          "date": "2026-12-05 18:00",
+          "live_url": "https://youtube.com/live/xxx"
+        },
+        {
+          "match_id": "M002",
+          "round": "Semi Final",
+          "team_a": "TBD",
+          "team_b": "TBD",
+          "score_a": 0,
+          "score_b": 0,
+          "status": "upcoming",
+          "date": "2026-12-06 18:00",
+          "live_url": ""
+        }
+      ]
+    },
+    {
+      "id": "T002",
+      "title": "Daily Solo Cup - 1v1 Mid Lane",
+      "game": "Mobile Legends: Bang Bang",
+      "status": "live",
+      "prize_pool": "50,000 MMK",
+      "entry_fee": "1,000 MMK",
+      "max_teams": 16,
+      "registered_teams": 16,
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "mode": "1v1 Custom",
+      "banner": "https://i.imgur.com/your_banner2.jpg",
+      "organizer": "MLBB Arena Official",
+      "rules": ["1v1 Mid Only", "First Blood / First Tower Win"],
+      "teams": [],
+      "matches": []
+    }
+  ]
+}
