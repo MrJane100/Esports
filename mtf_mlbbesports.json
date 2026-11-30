@@ -1,0 +1,168 @@
+{
+  "app_name": "MLBB Tournament Myanmar",
+  "version": "1.0.0",
+  "last_updated": "2026-11-30",
+  "tournaments": [
+    {
+      "id": "t001",
+      "title": "MLBB Myanmar Championship S1",
+      "status": "live",
+      "start_date": "10 Dec 2026",
+      "end_date": "15 Dec 2026",
+      "entry_fee": 0,
+      "prize_pool": 500000,
+      "currency": "MMK",
+      "max_teams": 32,
+      "registered_teams": 18,
+      "mode": "5v5",
+      "format": "Single Elimination",
+      "organizer": {
+        "name": "Myanmar Esports Hub",
+        "contact": "https://facebook.com/example"
+      },
+      "rules": [
+        "5v5 Draft Pick Mode",
+        "Best of 3 - Semi & Final",
+        "No Cheat / No Emulator",
+        "10 min နောက်ကျရင် အရှုံးပေးရမည်"
+      ],
+      "teams": [
+        {
+          "team_id": "team001",
+          "team_name": "Dark Legion",
+          "captain": "Dark",
+          "win_rate": "78%",
+          "players": [
+            { "ign": "Dark", "role": "Jungler", "hero": "Lancelot" },
+            { "ign": "Kira", "role": "Mid", "hero": "Valentina" },
+            { "ign": "Zaw", "role": "Gold Lane", "hero": "Claude" },
+            { "ign": "Phoe", "role": "EXP Lane", "hero": "Yu Zhong" },
+            { "ign": "Moe", "role": "Roamer", "hero": "Tigreal" }
+          ]
+        },
+        {
+          "team_id": "team002",
+          "team_name": "No Fear",
+          "captain": "Aung",
+          "win_rate": "72%",
+          "players": [
+            { "ign": "Aung", "role": "Jungler", "hero": "Hayabusa" },
+            { "ign": "Thu", "role": "Mid", "hero": "Lylia" },
+            { "ign": "KoKo", "role": "Gold Lane", "hero": "Beatrix" },
+            { "ign": "Min", "role": "EXP Lane", "hero": "Terizla" },
+            { "ign": "Htet", "role": "Roamer", "hero": "Mathilda" }
+          ]
+        },
+        {
+          "team_id": "team003",
+          "team_name": "Yangon Legends",
+          "captain": "Kyaw",
+          "win_rate": "65%",
+          "players": [
+            { "ign": "Kyaw", "role": "Jungler", "hero": "Ling" },
+            { "ign": "Nay", "role": "Mid", "hero": "Pharsa" },
+            { "ign": "Zin", "role": "Gold Lane", "hero": "Brody" },
+            { "ign": "Phyo", "role": "EXP Lane", "hero": "Paquito" },
+            { "ign": "Soe", "role": "Roamer", "hero": "Khufra" }
+          ]
+        },
+        {
+          "team_id": "team004",
+          "team_name": "Team Phoenix",
+          "captain": "Phoe",
+          "win_rate": "60%",
+          "players": [
+            { "ign": "Phoe", "role": "Jungler", "hero": "Fanny" },
+            { "ign": "Aye", "role": "Mid", "hero": "Novaria" },
+            { "ign": "Mya", "role": "Gold Lane", "hero": "Melissa" },
+            { "ign": "Hla", "role": "EXP Lane", "hero": "Arlott" },
+            { "ign": "Wai", "role": "Roamer", "hero": "Atlas" }
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "m001",
+          "round": "Quarter Final",
+          "team1": "Dark Legion",
+          "team2": "No Fear",
+          "score1": 2,
+          "score2": 1,
+          "status": "live",
+          "time": "Today 18:00",
+          "live_url": "https://facebook.com/live/example"
+        },
+        {
+          "match_id": "m002",
+          "round": "Quarter Final",
+          "team1": "Yangon Legends",
+          "team2": "Team Phoenix",
+          "score1": 2,
+          "score2": 0,
+          "status": "finished",
+          "time": "12 Dec 19:00",
+          "live_url": ""
+        },
+        {
+          "match_id": "m003",
+          "round": "Semi Final",
+          "team1": "Dark Legion",
+          "team2": "Yangon Legends",
+          "score1": 0,
+          "score2": 0,
+          "status": "upcoming",
+          "time": "14 Dec 18:00",
+          "live_url": ""
+        },
+        {
+          "match_id": "m004",
+          "round": "Final",
+          "team1": "TBD",
+          "team2": "TBD",
+          "score1": 0,
+          "score2": 0,
+          "status": "upcoming",
+          "time": "15 Dec 19:00",
+          "live_url": ""
+        }
+      ]
+    },
+    {
+      "id": "t002",
+      "title": "MLBB Diamond Cup - Weekly",
+      "status": "registering",
+      "start_date": "20 Dec 2026",
+      "end_date": "21 Dec 2026",
+      "entry_fee": 5000,
+      "prize_pool": 200000,
+      "currency": "MMK",
+      "max_teams": 16,
+      "registered_teams": 8,
+      "mode": "5v5",
+      "format": "Double Elimination",
+      "organizer": {
+        "name": "Myanmar Esports Hub",
+        "contact": "https://facebook.com/example"
+      },
+      "rules": [
+        "5v5 Classic Draft",
+        "Best of 1 - Early Round",
+        "Best of 3 - Final"
+      ],
+      "teams": [],
+      "matches": [
+        {
+          "match_id": "m101",
+          "round": "Round 1",
+          "team1": "TBD",
+          "team2": "TBD",
+          "score1": 0,
+          "score2": 0,
+          "status": "upcoming",
+          "time": "20 Dec 17:00",
+          "live_url": ""
+        }
+      ]
+    }
+  ]
+}
